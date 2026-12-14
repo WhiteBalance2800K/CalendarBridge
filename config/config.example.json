@@ -1,0 +1,21 @@
+{
+  "calendarName": "AI 任务",
+  "calendarIdentifier": null,
+  "codexPath": "/absolute/path/from/command-v-codex",
+  "workspace": "/absolute/path/to/CalendarBridge/workspace",
+  "stateDirectory": "/absolute/path/to/CalendarBridge/state",
+  "models": {
+    "astra": "gpt-6-astra",
+    "sol": "gpt-6.1-sol",
+    "terra": "gpt-6.1-terra",
+    "luna": "gpt-6-luna"
+  },
+  "daysBack": 30,
+  "daysAhead": 365,
+  "debounceSeconds": 2,
+  "timeoutSeconds": 3600,
+  "sandbox": "workspace-write",
+  "modelCatalogPath": "/absolute/path/to/.codex/models_cache.json",
+  "writableDirectories": [],
+  "reconciliationSeconds": 900
+}
